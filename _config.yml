@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Wei Jiang"
 title_separator          : "-"
 name                     : &name "Wei Jiang"
-description              : &description "CS Master student at Boston University"
+description              : &description "Wei Jiang, senior software engineer working on financial systems and data platforms."
 url                      : https://zjallenjiang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "zjallenjiang.github.io"
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Wei Jiang"
   avatar           : "profile.jpg"
-  bio              : "Computer Science Master student at Boston University"
-  location         : "Boston"
+  bio              : "Senior Software Engineer | Financial Systems & Data Platforms"
+  location         : "Shanghai, China"
   employer         :
   pubmed           :
   googlescholar    :
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "wei-jiang-561148183"
   orcid            :
   pinterest        :
   soundcloud       :

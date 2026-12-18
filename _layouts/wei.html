@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="author" content="Wei Jiang">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <link rel="icon" href="/assets/wei.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/wei.css">
+</head>
+<body class="{{ page.view }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="/" aria-label="Wei Jiang, home"><img src="/assets/wei.svg" alt="" width="40" height="40">Wei Jiang</a>
+  <nav aria-label="Main"><a href="/portfolio/">Projects</a><a href="/cv/">CV</a><a href="https://github.com/ZJAllenJiang">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a></nav>
+</header>
+<main class="wrap" id="main">
+  {% if page.view == 'home' %}
+  <section class="hero">
+    <div class="intro">
+      <p class="eyebrow"><span class="dot"></span> Shanghai, China</p>
+      <h1>Wei Jiang<span>.</span></h1>
+      <h2>Senior Software Engineer</h2>
+      <p class="summary">I build Java backend systems for scientists at Revvity Signals. Previously, I worked on financial data and regulatory reporting at Citi.</p>
+      <div class="actions"><a class="cta" href="/cv/">View CV <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a><a class="underline" href="https://www.linkedin.com/in/wei-jiang-561148183/">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a></div>
+    </div>
+    <div class="plot" aria-hidden="true">
+      <img src="/assets/stream.svg" width="590" height="420" alt="">
+    </div>
+  </section>
+  {% endif %}
+  {% if page.view == 'cv' %}
+    {% include wei-cv.html %}
+  {% else %}
+    {% include wei-projects.html %}
+  {% endif %}
+</main>
+<footer class="wrap">
+  <div><b>Wei Jiang</b><a href="mailto:weijiang@bu.edu">weijiang@bu.edu</a></div>
+  <div><a href="https://www.linkedin.com/in/wei-jiang-561148183/">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a><a href="https://github.com/ZJAllenJiang">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a></div>
+</footer>
+</body>
+</html>

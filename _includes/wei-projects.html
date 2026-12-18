@@ -1,0 +1,45 @@
+<section class="work" id="projects">
+  <div class="section-title">
+    {% if page.view == 'home' %}
+    <h2>Selected projects</h2>
+    {% else %}
+    <h1>Projects<span>.</span></h1>
+    {% endif %}
+    <a class="underline" href="https://github.com/ZJAllenJiang?tab=repositories">All repositories <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a>
+  </div>
+  <div class="cards">
+    <article>
+      <div class="art orders" aria-hidden="true">
+        <div class="receipt"><strong>Order #0412</strong><i></i><i></i><small>PAID</small></div>
+        <div class="credit"><span>DEMO</span><i></i><b>•••• 4242</b></div>
+      </div>
+      <div class="category">Payments · Java</div>
+      <h3>Commerce backend</h3>
+      <p>A Spring Boot storefront that connects checkout to Stripe payment intents and sends order events through ActiveMQ for asynchronous processing.</p>
+      <div class="links"><a href="https://github.com/ZJAllenJiang/ECom-Demo" aria-label="Commerce backend source on GitHub">Source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a></div>
+    </article>
+    <article>
+      <div class="art movies"><img src="/assets/movie-loop.webp" alt="Illustrated film personalities from Movie Loop" width="960" height="240"></div>
+      <div class="category">Data · Node.js</div>
+      <h3>Movie Loop</h3>
+      <p>What does your watch history say about you? Movie Loop scores public Douban records across four dimensions and explains how it picked one of 16 film personalities.</p>
+      <div class="links"><a href="https://movie-loop-zjallen.zjallenjiang.chatgpt.site">Try Movie Loop <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a><a href="https://github.com/ZJAllenJiang/movie-loop" aria-label="Movie Loop source on GitHub">Source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a></div>
+    </article>
+    <article>
+      <div class="art harbor" aria-hidden="true">
+        <img src="/assets/frost.webp" alt=""><img src="/assets/guardian.webp" alt=""><img src="/assets/ranger.webp" alt="">
+      </div>
+      <div class="category">WebGL · TypeScript</div>
+      <h3>Grayharbor</h3>
+      <p>A 3D browser game built with Three.js. Pick a hero, team up with four computer-controlled allies, and push down a single lane to destroy the opposing core.</p>
+      <div class="links"><a href="https://hots-aram-lab.zjallenjiang.chatgpt.site">Play on desktop <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a><a href="https://github.com/ZJAllenJiang/HOTS" aria-label="Grayharbor source on GitHub">Source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a></div>
+    </article>
+  </div>
+</section>
+{% if page.view == 'home' %}
+<section class="past">
+  <div class="section-title"><h2>Experience</h2><a class="underline" href="/cv/">Full CV <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13L13 3M3 3H13V13"/></svg></a></div>
+  <article><time>2025 – Present</time><h3>Revvity Signals</h3><p>Sr. Software Development Engineer &amp; Scrum Master. I took the backend for Gibson Assembly from beta to general availability, supporting up to 1,000 constructs per design.</p></article>
+  <article><time>2020 – 2025</time><h3>Citi</h3><p>Built Java services for financial reporting. My work on Spark partitioning and Parquet output cut processing time for 1.5 billion rows from about two hours to 21 minutes.</p></article>
+</section>
+{% endif %}

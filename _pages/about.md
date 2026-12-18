@@ -1,13 +1,10 @@
 ---
+layout: wei
+view: home
+title: "Wei Jiang | Senior Software Engineer"
 permalink: /
-title: "So called Wei"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+description: "Java backend engineering in Shanghai. Selected work in financial data, scientific software, and independent projects by Wei Jiang."
+redirect_from:
   - /about/
   - /about.html
 ---
-
-## Keep improving and earn respects.
-
-## Remind me who I am.
