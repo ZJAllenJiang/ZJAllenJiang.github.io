@@ -121,7 +121,6 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -133,6 +132,15 @@ exclude:
   - Capfile
   - Gemfile
   - Gruntfile.js
+  # AcademicPages demo assets are not portfolio materials.
+  - _retired-template
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - markdown_generator
   - LICENSE
   - README
   - Rakefile
