@@ -103,3 +103,15 @@ time{flex-shrink:0;white-space:nowrap;letter-spacing:0}
   .resume h4{margin:5pt 0 2pt}.resume ul{margin:2pt 0 5pt;padding-left:12pt}.resume li{margin:3pt 0}
   .resume article+article{margin-top:10pt}
 }
+
+/* The light mat eases the transition from the ivory page into the deep field. */
+.webb-plate{margin:0;width:100%;min-width:0}
+.webb-mat{padding:clamp(9px,1.25vw,16px);border:1px solid #d3d9d5;border-radius:10px;background:linear-gradient(145deg,#f0f1eb 5%,#e1e7e4 100%)}
+.webb-mat img{display:block;width:100%;height:auto;border-radius:4px;background:#0e131a}
+.webb-plate figcaption{margin:.8rem .15rem 0}
+.webb-caption-line{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.3rem .9rem}
+.webb-plate .webb-kicker{font:600 10px/1.45 ui-monospace,monospace;letter-spacing:.075em;color:#465952}
+.webb-caption-line a{font-size:12px;color:#345849;text-decoration:underline;text-underline-offset:.18em}
+.webb-plate .webb-title{font-size:15px;font-weight:600;color:#1e3130;margin:.4rem 0}
+.webb-plate .webb-credit{font-size:11px;line-height:1.45;color:#545e59;margin:0}
+@media (max-width:700px){.webb-plate{width:min(100%,540px);margin:16px auto 0}.webb-mat{padding:9px}.webb-caption-line{row-gap:.25rem}}
